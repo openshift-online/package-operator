@@ -1,7 +1,7 @@
 # Everything that is not owned by somebody defined via patterns below this one.
-* @package-operator/core-maintainers
+* @anfranci14 @andrebeltrami @Chee-Lu @ChunxiAlexLuo @lucasponce @radim-rh @robpblake
 
-go.mod @package-operator/core-maintainers/dependency-maintainers
-go.sum @package-operator/core-maintainers/dependency-maintainers
+go.mod @anfranci14 @andrebeltrami @Chee-Lu @ChunxiAlexLuo @lucasponce @radim-rh @robpblake
+go.sum @anfranci14 @andrebeltrami @Chee-Lu @ChunxiAlexLuo @lucasponce @radim-rh @robpblake
 
-.github/workflows @package-operator/core-maintainers
+.github/workflows @anfranci14 @andrebeltrami @Chee-Lu @ChunxiAlexLuo @lucasponce @radim-rh @robpblake
